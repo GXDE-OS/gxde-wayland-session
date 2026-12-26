@@ -1,3 +1,9 @@
+gxde-wayland-session (1.1.0-gxde2) unstable; urgency=medium
+
+  * 移除 libdtk2widget6-dev 运行时依赖，避免安装 Wayland 会话时带入开发包
+
+ -- shenmo <shenmo@spark-app.store>  Sun, 27 Dec 2026 01:30:00 +0800
+
 gxde-wayland-session (1.1.0-gxde1) unstable; urgency=medium
 
   * Wayland 会话默认合成器切换为 flakewm，gxde-wlcom 保留为回退会话
